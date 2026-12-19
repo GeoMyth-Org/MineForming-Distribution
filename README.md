@@ -1,2 +1,2 @@
-# GeoForming-Distribution
-Official Windows installer releases for GeoForming by GeoMyth.
+# MineForming-Distribution
+Official Windows installer releases for MineForming by GeoMyth.
